@@ -1,5 +1,10 @@
 # risca-palito-front
 
+> **English summary**
+> Risca Palito is Nim misère for two players: strike matchsticks from one row per turn, and whoever takes the last one loses. Play a friend by room code or a perfect-play computer opponent.
+> Built with Svelte 5, Vite, socket.io-client, and Vitest. It talks to a shared Node.js/Socket.IO game server (private repo) and reuses the [arcade-hub-ui](https://github.com/Gabryelryba/arcade-hub-ui) package.
+> **Play it:** https://risca-palito.onrender.com
+
 Risca Palito é um site independente: Nim misère para dois. Os jogadores riscam palitos de uma fileira em turnos; quem riscar o último perde. Dá para jogar com um amigo, por código de sala, ou contra o computador.
 
 Este repositório é só o site do jogo. O servidor é o [arcade-hub-back](https://github.com/Gabryelryba/arcade-hub-back) (id do jogo: `stick-slash`), compartilhado com os outros jogos. O código comum (componentes, socket, i18n, estilos) vem do pacote [arcade-hub-ui](https://github.com/Gabryelryba/arcade-hub-ui).
